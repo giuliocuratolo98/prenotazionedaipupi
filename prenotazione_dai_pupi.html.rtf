@@ -1,0 +1,113 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2865
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 \
+<!doctype html>\
+<html lang="it">\
+<head>\
+<meta charset="utf-8">\
+<meta name="viewport" content="width=device-width, initial-scale=1">\
+<title>Prenotazione - Ristorante Dai Pupi</title>\
+<style>\
+body \{ font-family: Georgia, serif; background-color: #f5f0dc; color: #5c3a21; padding: 30px; \}\
+.box \{ max-width: 550px; margin: auto; background: #fff8f0; padding: 25px; border-radius: 12px; box-shadow: 0 0 15px rgba(0,0,0,0.1); \}\
+h2 \{ text-align: center; margin-bottom: 20px; \}\
+label \{ font-weight: bold; margin-top: 10px; display: block; \}\
+input, textarea, select, button \{ width: 100%; padding: 10px; margin-top: 5px; border-radius: 6px; border: 1px solid #ccc; font-size: 16px; font-family: Georgia, serif; \}\
+button \{ background-color: #5c3a21; color: #f5f0dc; border: none; cursor: pointer; margin-top: 15px; \}\
+</style>\
+</head>\
+<body>\
+<div class="box">\
+<h2>Prenota un Tavolo \'96 Ristorante Dai Pupi</h2>\
+<form id="prenotazioneForm" action="https://formspree.io/f/xwpylgwb" method="POST" onsubmit="return validateForm()">\
+\
+<label>Data</label>\
+<input type="date" id="data" name="data" required>\
+\
+<label>Orario</label>\
+<select id="ora" name="ora" required>\
+<option value="">Seleziona un orario</option>\
+<!-- Lunedi-Martedi 19:00-22:30 -->\
+<option>19:00</option>\
+<option>19:15</option>\
+<option>19:30</option>\
+<option>19:45</option>\
+<option>20:00</option>\
+<option>20:15</option>\
+<option>20:30</option>\
+<option>20:45</option>\
+<option>21:00</option>\
+<option>21:15</option>\
+<option>21:30</option>\
+<option>21:45</option>\
+<option>22:00</option>\
+<option>22:15</option>\
+<option>22:30</option>\
+<!-- Mercoledi-Domenica 12:00-14:45 e 19:00-22:30 -->\
+<option>12:00</option>\
+<option>12:15</option>\
+<option>12:30</option>\
+<option>12:45</option>\
+<option>13:00</option>\
+<option>13:15</option>\
+<option>13:30</option>\
+<option>13:45</option>\
+<option>14:00</option>\
+<option>14:15</option>\
+<option>14:30</option>\
+<option>14:45</option>\
+<option>19:00</option>\
+<option>19:15</option>\
+<option>19:30</option>\
+<option>19:45</option>\
+<option>20:00</option>\
+<option>20:15</option>\
+<option>20:30</option>\
+<option>20:45</option>\
+<option>21:00</option>\
+<option>21:15</option>\
+<option>21:30</option>\
+<option>21:45</option>\
+<option>22:00</option>\
+<option>22:15</option>\
+<option>22:30</option>\
+</select>\
+\
+<label>Numero di persone</label>\
+<input type="number" id="persone" name="persone" min="1" required>\
+\
+<label>Nome e cognome</label>\
+<input type="text" id="nome" name="nome" required>\
+\
+<label>Telefono</label>\
+<input type="tel" id="telefono" name="telefono" required>\
+\
+<label>Email</label>\
+<input type="email" id="email" name="email" required>\
+\
+<label>Note</label>\
+<textarea id="note" name="note" rows="4" placeholder="Richieste particolari\'85" required></textarea>\
+\
+<button type="submit">Invia Prenotazione</button>\
+</form>\
+</div>\
+\
+<script>\
+function validateForm() \{\
+document.body.innerHTML = `\
+<div class="box">\
+<h2>Grazie!</h2>\
+<p>Riceverete al pi\'f9 presto una email di conferma con lo sconto a voi dedicato.<br>\
+Andr\'e0 mostrato al vostro arrivo al ristorante. Grazie!</p>\
+</div>`;\
+return true;\
+\}\
+</script>\
+</body>\
+</html>\
+}
